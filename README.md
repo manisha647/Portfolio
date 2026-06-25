@@ -8,7 +8,7 @@ Built with **Next.js 15**, **TypeScript**, **Tailwind CSS**, and **Framer Motion
 
 ## 🌐 Live Website
 
-🔗 https://your-vercel-link.vercel.app
+🔗 portfolio-5iw2pzbsc-manisha647s-projects.vercel.app
 
 ---
 
@@ -179,12 +179,6 @@ Build for production
 ```bash
 npm run build
 ```
-
----
-
-## 📸 Preview
-
-<img width="100%" src="public/preview.png"/>
 
 ---
 
